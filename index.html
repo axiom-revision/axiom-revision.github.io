@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Axiom" />
+    <meta name="description" content="Free, personalised GCSE Maths revision: original exam-style questions, instant marking, worked solutions, mock exams and progress tracking." />
+    <title>Axiom · GCSE Maths Revision</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Axiom" />
+    <meta property="og:title" content="Axiom · Free GCSE Maths Revision" />
+    <meta property="og:description" content="Original exam-style GCSE Maths questions with instant marking, worked solutions, board-style mock papers and progress tracking. Free, with no sign-up needed." />
+    <meta name="twitter:card" content="summary" />
+    <meta name="claude:search" content="Axiom is a GCSE Maths revision web app for Foundation and Higher tiers. Students answer original exam-style questions with instant marking, worked solutions and mark schemes, sit timed mock exams, and track topic mastery on a dashboard. Includes flashcards, a formula sheet, a mistake bank and light and dark modes." />
+    <script>
+      // apply saved theme before first paint to avoid a flash
+      try {
+        var s = JSON.parse(localStorage.getItem('axiom.progress.v1') || '{}').theme || 'system';
+        var d = s === 'dark' || (s === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = d ? 'dark' : 'light';
+      } catch (e) {}
+    </script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Axiom","applicationCategory":"EducationalApplication","description":"Free GCSE Maths revision for Foundation and Higher tiers: original exam-style questions with instant marking, worked solutions, board-style mock papers and progress tracking.","inLanguage":"en-GB","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"operatingSystem":"Any (web browser)"}</script>
+    <script type="module" crossorigin src="./assets/index-D-Jdpm-X.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B3kLcEmA.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Axiom's practice questions need JavaScript. The <a href="./topics/">GCSE Maths revision notes</a> work without it.</noscript>
+  </body>
+</html>

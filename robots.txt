@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaymartinjoshua-crypto.github.io/axiom/sitemap.xml
